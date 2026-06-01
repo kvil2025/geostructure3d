@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+venv/
+.env
+*.env.local
+
+# Data files (too large for git)
+backend/data/
+*.ply
+*.las
+*.laz
+*.pcd
+
+# Node
+node_modules/
+frontend/dist/
+.vite/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.secrets/
+*.secret
